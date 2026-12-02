@@ -1,0 +1,51 @@
+a = [ 1 , 2 , 3 , 4 , 5 ]
+print(a)
+for value in range(1,6):
+    print(value)
+    
+b = ['nafas' , 'elina' , 'nahal' , 'bahar']
+print(b[0:1])
+print(b[-1 :])
+
+c = ["a" , "b" , "c"]
+print("l :" , len(c))
+
+numbers = [1 , 2 , 3 ]
+numbers.append(4)
+print(numbers)
+
+del numbers[-2]
+print(numbers)
+  
+  
+d = numbers[0] + numbers[1]
+print(d)
+
+m = [2 , 4 , 6 , 8 , 10]
+if 8 in m :
+    print("ok")
+else:
+    print("not ok")
+    
+    
+h = [ ]
+h.append(3) , h.append(6) , h.append(9)
+print(h)
+
+
+k = [10 , 20 , 30 , 40 , 50 ]
+t = 0
+for f in k:
+    t += f
+print(f"avg : {t}")
+
+q = [5 , 15 , 8 , 20 , 3]
+for y in q:
+    if y > 10 :
+        print(y)
+        
+g = [1 , 2 , 3]
+o = [4 , 5 , 6]
+print(g + o)
+
+
