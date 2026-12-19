@@ -1,0 +1,107 @@
+def car_info(brand , model , year=None):
+    if year:
+        return f"{brand} {model} -{year}"
+    return f"{brand} {model}"
+
+print(car_info("Benz" , "C200" , 2024))
+print(car_info("BMW" , "M4"))
+
+
+def book_info(title , author):
+    return f"the book {title} was written by {author} ."
+
+print(book_info("python" , "Eric Matthes"))
+
+
+while True :
+    first_name = input("Enter your first name: ")
+    
+    if first_name == "q":
+        break
+    
+    last_name = input("Enter your last name : ")
+    
+    if last_name == "q": 
+     break
+
+    print(f"Hello {first_name} , {last_name}")
+
+
+
+def describe_pet(animal_name , animal_type="cat"):
+    print(f"I have a {animal_type} .")
+    print(f"My {animal_name} name is {animal_type} ")
+    
+    
+describe_pet("Luna")
+describe_pet("Max" , "dog")
+
+
+orders = [
+    "pizza"
+    "burger"
+    "pasta"
+]
+copmleted_orders = []
+
+def process_orders():
+    while orders:
+        current_order = orders.pop(0)
+        print(f"preparing {current_order}")
+        copmleted_orders.append(current_order)
+        
+process_orders()
+print(copmleted_orders)
+
+
+def build_student(first_name , last_name , **information):
+    student = {
+        "first_name": first_name , 
+        "last_name": last_name
+    }
+    student.update(information)
+    
+    return student
+
+student = build_student(
+    "Ali" ,
+    "Ahmadi" ,
+    university="Sharif" , 
+    major="computer" ,
+    age=22     
+)
+print(student)   
+
+
+students = []
+while True:
+    first_name = input("Enter your first name : ")
+    
+    if first_name == "q":
+        break
+    
+    last_name = input("Enter your last name: ")
+    
+    if last_name == "q":
+        break
+    
+    major = input("Enter major: ")
+    
+    if major == "q":
+        break
+    
+    age = input("Enter age : ")
+    
+    if age == "q":
+        break
+    
+    student = {
+        "first_name" : first_name ,
+        "last_name" : last_name ,
+        "major" : major ,
+        "age" : int(age) 
+    }
+    
+    students.append(students)
+    
+print(students)
